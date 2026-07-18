@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Feed</title>
+<link rel="stylesheet" href="style.css" />
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <h1>The Feed</h1>
+  <p class="tagline">Ideas that stick. Thoughts that needed out.</p>
+</header>
+
+<main>
+  <form id="postForm" class="post-form">
+    <div class="type-toggle">
+      <button type="button" class="type-btn active" data-type="idea">Idea</button>
+      <button type="button" class="type-btn" data-type="vent">Vent</button>
+    </div>
+    <textarea id="bodyInput" placeholder="What's on your mind..." maxlength="2000" rows="3" required></textarea>
+    <div class="form-footer">
+      <span class="char-count"><span id="charCount">0</span>/2000</span>
+      <button type="submit" class="post-btn">Post</button>
+    </div>
+  </form>
+
+  <div id="feed" class="feed"></div>
+  <p id="emptyState" class="empty-state">Nothing here yet. Be the first.</p>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

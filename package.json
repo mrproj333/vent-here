@@ -1,0 +1,14 @@
+{
+  "name": "idea-vent-app",
+  "version": "1.0.0",
+  "description": "A public, permanent black-and-gold feed for ideas and vents. Doubles as a Telegram Mini App.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "bot": "node bot/bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "ISC"
+}
